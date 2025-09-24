@@ -42,10 +42,10 @@ public class OrderRepository {
         Order oh1 = new Order(1, 1, "RUB", itemsList1);
 
         List<OrderItem> itemsList2 = orderItemRepository.getOrderItemsById(2);
-        Order oh2 = new Order(2, 1, "RUB", itemsList2);
+        Order oh2 = new Order(2, 2, "RUB", itemsList2);
 
         List<OrderItem> itemsList3 = orderItemRepository.getOrderItemsById(3);
-        Order oh3 = new Order(3, 2, "RUB", itemsList3);
+        Order oh3 = new Order(3, 3, "RUB", itemsList3);
 
         order.put(1, oh1);
         order.put(2, oh2);
